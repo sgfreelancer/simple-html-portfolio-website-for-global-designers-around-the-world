@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Designers Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:#111827;
+    color:#fff;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+    opacity:0.9;
+}
+
+nav{
+    background:#fff;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 10%;
+}
+
+.about{
+    text-align:center;
+}
+
+.about h2,
+.portfolio h2,
+.services h2,
+.contact h2{
+    margin-bottom:20px;
+    color:#111827;
+}
+
+.portfolio-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.portfolio-item{
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.portfolio-item img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.portfolio-item h3{
+    padding:15px;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.service-box{
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 25px;
+    background:#111827;
+    color:#fff;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+footer{
+    background:#111827;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Global Designers</h1>
+    <p>Creative Designers Connecting Ideas Across the World</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+        We are a global community of talented designers specializing in
+        branding, UI/UX, graphic design, web design, and creative solutions.
+        Our mission is to deliver impactful visual experiences for clients worldwide.
+    </p>
+</section>
+
+<section id="portfolio" class="portfolio">
+    <h2>Featured Projects</h2>
+
+    <div class="portfolio-grid">
+
+        <div class="portfolio-item">
+            <img src="https://via.placeholder.com/600x400" alt="Project">
+            <h3>Brand Identity Design</h3>
+        </div>
+
+        <div class="portfolio-item">
+            <img src="https://via.placeholder.com/600x400" alt="Project">
+            <h3>Website UI Design</h3>
+        </div>
+
+        <div class="portfolio-item">
+            <img src="https://via.placeholder.com/600x400" alt="Project">
+            <h3>Mobile App Experience</h3>
+        </div>
+
+        <div class="portfolio-item">
+            <img src="https://via.placeholder.com/600x400" alt="Project">
+            <h3>Creative Marketing Design</h3>
+        </div>
+
+    </div>
+</section>
+
+<section id="services" class="services">
+    <h2>Our Services</h2>
+
+    <div class="services-grid">
+
+        <div class="service-box">
+            <h3>Graphic Design</h3>
+            <p>Creative visual solutions for businesses and brands.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>UI/UX Design</h3>
+            <p>Beautiful and user-friendly digital experiences.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Branding</h3>
+            <p>Professional brand identities that stand out globally.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Web Design</h3>
+            <p>Modern, responsive, and engaging website designs.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Let's Collaborate</h2>
+    <p>Partner with talented designers from around the world.</p>
+    <a href="mailto:hello@globaldesigners.com">Contact Us</a>
+</section>
+
+<footer>
+    <p>&copy; 2026 Global Designers. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
